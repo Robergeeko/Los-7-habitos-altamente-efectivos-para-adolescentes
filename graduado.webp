@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Habito 2</title>
+        <link rel="stylesheet" href="index.css" />
+    </head>
+    <body>
+        <header class="contenedor">
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Pagina Principal</a></li>
+                    <li>
+                        <a>Habitos</a>
+                        <ul>
+                            <li><a href="habito1.html">Habito 1</a></li>
+                            <li><a href="habito2.html">Habito 2</a></li>
+                            <li><a href="#">Habito 3</a></li>
+                            <li><a href="#">Habito 4</a></li>
+                            <li><a href="#">Habito 5</a></li>
+                            <li><a href="#">Habito 6</a></li>
+                            <li href="#"><a>Habito 7</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Galeria</a></li>
+                    <li><a href="#">Formulario de Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+        <br />
+        <h1>Habito 2: Comenzar con un fin en la mente</h1>
+        <div class="contenedor">
+            <div class="texto">
+                <p>
+                    Comenzar con un fin en mente significa basarse en el principio de que todas las cosas se crean dos
+                    veces: primero hay una creación mental y luego una creación física. Sean Covey utiliza una analogía
+                    muy poderosa para los adolescentes: imagina que tienes que armar un rompecabezas de mil piezas, pero
+                    no tienes la imagen de la caja para guiarte. ¿Cómo sabrías por dónde empezar o si vas por el camino
+                    correcto? La vida sin una visión clara es exactamente así. Este hábito nos invita a diseñar nuestro
+                    propio "mapa" antes de dar el primer paso, asegurándonos de que la escalera que estamos subiendo
+                    esté apoyada en la pared correcta.
+                </p>
+
+                <p>
+                    Una de las herramientas más prácticas que propone este capítulo es la redacción de un
+                    <strong>Enunciado de Misión Personal</strong>. Covey describe este enunciado como un "plano" para tu
+                    vida, una constitución personal que te ayuda a decidir qué es importante y qué no lo es. Para un
+                    joven, esto no significa tener resuelto qué carrera estudiará a los 40 años, sino definir qué tipo
+                    de persona quiere ser hoy: ¿un amigo leal?, ¿un estudiante dedicado?, ¿alguien que respeta su
+                    cuerpo? Al tener estos valores por escrito, las decisiones difíciles —como decir "no" a algo que te
+                    aleja de tus metas— se vuelven mucho más sencillas de tomar, porque tienes un "sí" más grande
+                    ardiendo por dentro.
+                </p>
+
+                <p>
+                    El Hábito 2 también nos advierte sobre los "centros" de nuestra vida. Muchos adolescentes cometen el
+                    error de centrar su existencia en sus amigos, en su pareja, en los videojuegos o en el dinero. El
+                    problema es que estos centros son inestables: los amigos cambian, las relaciones terminan y las
+                    posesiones se pierden. Covey propone que centremos nuestra vida en
+                    <strong>principios universales</strong> (como la honestidad, el servicio y el respeto), ya que estos
+                    son inamovibles y siempre nos darán la dirección correcta, sin importar qué tan tormentoso sea el
+                    entorno social.
+                </p>
+
+                <p>
+                    Finalmente, este hábito nos enseña a tomar el control de nuestro guion. Si no te tomas el tiempo de
+                    definir quién eres y hacia dónde vas, otros lo harán por ti: tus amigos, la publicidad, las redes
+                    sociales o las expectativas de los demás. Comenzar con un fin en mente es el acto de rebelión más
+                    grande que un joven puede tener, porque significa que tú, y nadie más, eres el arquitecto de tu
+                    propio futuro. Es pasar de ser una pieza en el tablero de alguien más a ser quien decide el próximo
+                    movimiento en su propia vida.
+                </p>
+                <p>
+                    Para aterrizar la visión a la realidad cotidiana, Sean Covey propone desglosar nuestra misión en los
+                    diferentes <strong>roles</strong> que desempeñamos: hijo, estudiante, amigo o deportista. Comenzar
+                    con un fin en mente no es una fantasía lejana, sino un ejercicio de equilibrio donde definimos metas
+                    específicas para cada una de estas facetas. Al establecer objetivos semanales claros, evitamos la
+                    sensación de ir a la deriva y empezamos a vivir con intención. Este enfoque nos protege de la
+                    "tiranía de lo urgente", permitiéndonos discernir qué actividades realmente contribuyen a nuestro
+                    crecimiento y cuáles son simples distracciones que nos alejan de nuestra esencia. En última
+                    instancia, este hábito nos otorga la madurez necesaria para entender que el éxito no se mide por lo
+                    que tenemos, sino por la congruencia entre nuestras acciones diarias y los valores que hemos
+                    decidido abrazar como nuestra brújula personal.
+                </p>
+            </div>
+            <div class="columnaimagenes">
+                <img src="imagenesH2/YouCan.jpg" alt="You Can" />
+                <img src="imagenesH2/FinEnMente.jpg" alt="Fin en mente" />
+                <img src="imagenesH2/decidido.jpg" alt="Decidido" />
+            </div>
+        </div>
+        <br />
+        <div class="video">
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/gpIjLDDwldM?si=-U5fhRtzujZMXrDq"
+                title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+        </div>
+
+        <br /><br />
+        <footer>
+            <p>
+                <b
+                    >Los 7 Hábitos de los Adolescentes Altamente Efectivos<br />
+                    Todos los derechos reservados al Equipo #2 de Programadores Juniors</b
+                >
+            </p>
+        </footer>
+    </body>
+</html>
